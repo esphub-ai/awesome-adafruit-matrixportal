@@ -1,0 +1,16 @@
+{
+  "name": "awesome-adafruit-matrixportal",
+  "version": "1.0.0",
+  "description": "EspHub projects and firmware examples for Adafruit MatrixPortal ESP32 series",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/esphub-ai/awesome-adafruit-matrixportal.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.js"
+  }
+}
