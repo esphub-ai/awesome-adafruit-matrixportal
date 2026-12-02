@@ -1,7 +1,7 @@
 {
   "id": "98880689-c233-4ac2-a26b-fb715ef0beb4",
   "name": "MatrixPortal S3 RGB Blink",
-  "description": "Blink the onboard NeoPixel on GPIO4 at low brightness.",
+  "description": "EspHub adaptation for Adafruit MatrixPortal S3 based on espressif/esp-idf blink example (commit f5c3654a). Blink the onboard NeoPixel on GPIO4 at low brightness.",
   "boards": [
     "adafruit/matrixportal-s3"
   ],
