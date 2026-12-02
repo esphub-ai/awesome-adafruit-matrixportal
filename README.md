@@ -12,7 +12,6 @@ EspHub projects and firmware examples for Adafruit MatrixPortal ESP32 series.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `rgb-blink` | MatrixPortal S3 RGB Blink | `adafruit/matrixportal-s3` | `98880689-c233-4ac2-a26b-fb715ef0beb4` |
 
 ## Local Validation & Build
 
